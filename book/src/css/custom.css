@@ -1,0 +1,154 @@
+/* ===== HERO SECTION ===== */
+.heroContainer {
+  min-height: 90vh;
+  background: radial-gradient(circle at top, #1a1f36, #0a0d1a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #f0e8ff;
+}
+
+.heroTitle {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff6ec7, #ffb347);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  margin: 1rem 0 2rem;
+  opacity: 0.85;
+  color: #d8c3fc;
+}
+
+.heroButton {
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  background: linear-gradient(90deg, #ff6ec7, #ffb347);
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  margin-bottom: 3rem;
+}
+
+.heroButton:hover {
+  opacity: 0.9;
+}
+
+/* ===== FEATURE CARDS ===== */
+.cardGrid {
+  display: flex;
+  gap: 1.2rem;
+  margin-top: 2rem;
+}
+
+.featureCard {
+  background: rgba(255,255,255,0.05);
+  padding: 1.2rem 1.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.1);
+  font-weight: 500;
+}
+
+/* ===== DOCS SIDEBAR ===== */
+.theme-doc-sidebar-container {
+  background: linear-gradient(180deg, #0c0c1b, #05050a);
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+
+.menu__link {
+  color: #c5c0ff;
+  font-weight: 500;
+  border-radius: 8px;
+  margin: 4px 6px;
+}
+
+.menu__link:hover {
+  background: rgba(255,110,199,0.12);
+  color: #ff6ec7;
+}
+
+.menu__link--active {
+  background: linear-gradient(90deg, #ff6ec7, #ffb347);
+  color: #000 !important;
+  font-weight: 700;
+}
+
+/* ===== DOCS CONTENT ===== */
+.markdown h1 {
+  font-size: 2.6rem;
+  background: linear-gradient(90deg, #ff6ec7, #ffb347);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.markdown h2 {
+  color: #ff6ec7;
+  margin-top: 2rem;
+}
+
+.markdown p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #e6e0ff;
+}
+
+.markdown ul li {
+  margin-bottom: 0.4rem;
+}
+
+/* ===== DOCS PAGE BACKGROUND ===== */
+.main-wrapper {
+  background: radial-gradient(circle at top, #0a0b17, #000);
+}
+
+/* ===== SIDEBAR SPACING ===== */
+.theme-doc-sidebar-menu {
+  padding: 1rem 0.8rem;
+}
+
+.menu__list-item {
+  margin-bottom: 10px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: rgba(0,0,0,0.85);
+  backdrop-filter: blur(12px);
+}
+
+.navbar__title {
+  font-weight: 700;
+  background: linear-gradient(90deg, #ff6ec7, #ffb347);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== PAGINATION BUTTONS ===== */
+.pagination-nav__link {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 14px;
+  padding: 1.2rem;
+  transition: all 0.25s ease;
+}
+
+.pagination-nav__link:hover {
+  background: linear-gradient(90deg, #ff6ec7, #ffb347);
+  color: #000;
+  border-color: transparent;
+}
+
+.pagination-nav__label {
+  font-weight: 700;
+}
+
+.pagination-nav__sublabel {
+  opacity: 0.8;
+}
