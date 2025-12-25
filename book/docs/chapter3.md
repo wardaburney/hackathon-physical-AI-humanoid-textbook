@@ -1,49 +1,45 @@
 ---
 id: chapter3
-title: "Chapter 3: Key Technologies Behind Humanoid Robots"
+title: "Chapter 3: Core Technologies Enabling Humanoid Robotics"
 ---
 
-<!--
-This chapter explains the foundational technologies
-that enable humanoid robots to function effectively.
--->
+# Systems That Drive Humanoid Robots
 
-# Technologies Powering Humanoid Robots
+Humanoid robots depend on several interconnected technologies working together.
+Each system contributes to the robot’s ability to sense its surroundings,
+process information, and take physical action.
 
-Humanoid robots rely on multiple technological systems working together.
-Each component plays a specific role in allowing the robot to perceive,
-think, and act within its environment.
+## Artificial Intelligence Systems
 
-## Artificial Intelligence
+Artificial Intelligence forms the decision-making core of a humanoid robot.
+It enables the system to interpret data, plan responses,
+and enhance its behavior through learning and experience.
 
-Artificial Intelligence provides the decision-making capability of a robot.
-It allows humanoid systems to analyze information, plan actions,
-and improve performance through learning and experience.
+## Perception and Sensor Technologies
 
-## Sensory Systems
+Sensors provide the robot with awareness of the physical environment.
+They gather data such as images, sound, and physical contact information.
 
-Sensors act as the robot’s connection to the physical world.
-They collect information such as visual data, sound, and physical contact.
-
-Common sensors include:
-- Cameras for vision
-- Microphones for audio input
+Commonly used sensors include:
+- Cameras that enable visual perception
+- Microphones for capturing sound
 - Touch and force sensors for physical interaction
 
-## Actuation and Movement
+## Motion and Actuation Mechanisms
 
-Actuators are responsible for generating movement.
-They include motors, joints, and mechanical components that control
-the robot’s posture and motion.
+Actuators generate movement within the robot.
+They consist of motors, joints, and mechanical structures
+that control posture, balance, and motion.
 
-Through actuators, robots can walk, grasp objects, and perform precise tasks.
+Through actuation systems, humanoid robots can walk,
+manipulate objects, and carry out precise physical tasks.
 
-## Control Architecture
+## Control and Coordination Systems
 
-Control systems coordinate all hardware and software components.
-They ensure that sensor input, AI decisions, and actuator movements
-work together in a stable and safe manner.
+Control architectures manage the interaction between software and hardware.
+They ensure that sensory input, AI-based decisions, and physical movements
+operate together safely and smoothly.
 
-By integrating these core technologies,
-humanoid robots can communicate with humans,
-recognize objects, and perform actions reliably.
+By combining these essential technologies,
+humanoid robots can interact with humans,
+identify objects, and perform actions with reliability and accuracy.

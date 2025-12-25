@@ -1,27 +1,22 @@
 ---
 id: intro
-title: "Introduction"
+title: "Introduction: Exploring Physical AI and Humanoid Robotics"
 ---
 
-<!--
-This introduction presents the purpose and scope
-of the book on Physical AI and humanoid robotics.
--->
+# Exploring Physical AI and Humanoid Robotics
 
-# Understanding Physical AI and Humanoid Robotics
+Physical AI describes intelligent systems that are integrated into machines
+capable of interacting with the real, physical world rather than existing
+solely in software. These systems can sense their surroundings,
+process information, and respond through movement or action.
 
-Physical AI refers to intelligent systems that are not limited to software
-but are embedded in machines capable of interacting with the physical world.
-These machines can observe their environment, process information,
-and respond through movement or action.
+In this book, you will learn about:
+- The core principles of Physical AI  
+- The design and functionality of humanoid robots  
+- Essential technologies that enable intelligent sensing and motion  
+- Real-world applications of humanoid robotics  
+- Future directions for AI-powered machines  
 
-In this book, you will explore:
-- The fundamental concept of Physical AI
-- The structure and behavior of humanoid robots
-- Key technologies that enable intelligent movement and perception
-- Practical uses of humanoid robots in real-life situations
-- Future possibilities in AI-driven robotics
-
-By the end of this book, readers will gain a clear understanding
-of how artificial intelligence and robotics work together
-to build machines that behave intelligently in human environments.
+By the end of this book, readers will gain a solid understanding
+of how artificial intelligence and robotics combine to create
+machines capable of intelligent behavior in human environments.

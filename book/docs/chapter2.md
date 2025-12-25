@@ -1,44 +1,40 @@
 ---
 id: chapter2
-title: "Chapter 2: Introduction to Humanoid Robots"
+title: "Chapter 2: Overview of Humanoid Robotics"
 ---
 
-<!--
-This chapter is written as an original explanation
-based on the learning objectives of the project.
--->
+# What Are Humanoid Robots?
 
-# Understanding Humanoid Robots
+Humanoid robots are robotic machines created to mimic the human body
+in both physical structure and movement.
+Their design is based on human anatomy, allowing them to operate efficiently
+in environments made for people.
 
-Humanoid robots are robotic systems designed to resemble the human body
-in both appearance and movement.  
-Their structure is inspired by human anatomy, which allows them to function
-effectively in spaces built for people.
+A standard humanoid robot usually consists of:
+- An upper body that helps with balance and interaction
+- Arms and legs that enable movement and object handling
+- Sensors that function similarly to human sight, hearing, and touch
 
-A typical humanoid robot includes:
-- An upper body for balance and interaction
-- Limbs such as arms and legs for movement and manipulation
-- Sensors that act as vision, hearing, and touch
+## Goals of Human-Like Robot Design
 
-## Purpose of Humanoid Design
+The primary goal of humanoid robot design is to make interaction between
+humans and machines more natural and effective.
 
-The main reason for creating humanoid robots is to enable smooth interaction
-between humans and machines.
+These robots are commonly built to:
+- Assist people in homes, offices, and industrial settings
+- Learn tasks by observing and copying human behavior
+- Adapt intelligently to changing surroundings
 
-These robots are often developed to:
-- Support humans in workplaces and homes
-- Observe and imitate human actions to learn tasks
-- Respond intelligently to changing environments
+Because their appearance and movements are familiar,
+humans tend to communicate with them more easily.
 
-Because their form is familiar, humans can communicate with them more naturally.
+## Examples in Practical Use
 
-## Real-World Examples
+Several humanoid robots have already shown impressive real-world performance.
 
-Several humanoid robots have already demonstrated advanced capabilities.
+Notable examples include:
+- **Pepper**, developed for social interaction and communication
+- **Atlas**, an advanced robot known for balance, mobility, and agility
 
-Some well-known examples include:
-- **Pepper**, which is designed for social interaction and communication
-- **Atlas**, a highly dynamic robot developed for balance, movement, and agility
-
-These examples show how humanoid robots combine mechanical design
-with artificial intelligence to perform complex actions.
+These robots demonstrate how humanoid design combines mechanical engineering
+with artificial intelligence to carry out complex tasks.
